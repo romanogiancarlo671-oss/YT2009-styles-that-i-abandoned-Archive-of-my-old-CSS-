@@ -1,0 +1,18 @@
+/* RIMOZIONE FOOTER BUGGATO YT2009 */
+#footer-container, 
+#footer, 
+.footer-ads, 
+#yt2009-footer {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+}
+
+/* Rimuove eventuali link residui che galleggiano */
+#baseDiv > table:last-child, 
+#baseDiv > div:last-child {
+    display: none !important;
+}
